@@ -1,0 +1,10 @@
+{
+  "name": "browser-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "description": "MCP local de automação de navegador (puppeteer-core + Chrome do sistema), para uso pessoal do Claude Code nesta máquina.",
+  "main": "server.js",
+  "dependencies": {
+    "puppeteer-core": "21.11.0"
+  }
+}
